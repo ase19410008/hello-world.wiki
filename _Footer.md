@@ -1,1 +1,1 @@
-Footer
+https://docs.github.com/ja/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
